@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState } from "react";
@@ -10,14 +11,14 @@ export default function AIChatWidget() {
   return (
     <div className="ai-widget">
       {open && (
-        <section className="ai-panel" aria-label="BotA assistant">
+        <section className="ai-panel" aria-label="SOVI assistant">
           <div className="ai-panel-header">
             <div className="ai-avatar" aria-hidden="true">
               <span>B.</span>
             </div>
 
             <div className="ai-panel-title">
-              <strong>BotA Assistant</strong>
+              <strong>SOVI Assistant</strong>
               <span>
                 <i className="status-dot" />
                 Your clinic conversation assistant
@@ -39,16 +40,16 @@ export default function AIChatWidget() {
               MEET YOUR AI CLINIC ASSISTANT
             </div>
 
-            <h3>How can BotA help?</h3>
+            <h3>How can SOVI help?</h3>
 
             <p>
-              Discover how BotA can help clinics handle routine patient
+              Discover how SOVI can help clinics handle routine patient
               questions and appointment requests more smoothly.
             </p>
 
             <div className="ai-suggestions">
               <a href="#product" onClick={() => setOpen(false)}>
-                Explore BotA features <span aria-hidden="true">↗</span>
+                Explore SOVI features <span aria-hidden="true">↗</span>
               </a>
 
               <a href="#contact" onClick={() => setOpen(false)}>
@@ -62,7 +63,7 @@ export default function AIChatWidget() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              Try the BotA prototype{" "}
+              Try the SOVI prototype{" "}
               <span aria-hidden="true">↗</span>
             </a>
 
@@ -81,7 +82,7 @@ export default function AIChatWidget() {
         className={`ai-orb ${open ? "ai-orb-active" : ""}`}
         type="button"
         onClick={() => setOpen((value) => !value)}
-        aria-label={open ? "Close BotA assistant" : "Open BotA assistant"}
+        aria-label={open ? "Close SOVI assistant" : "Open SOVI assistant"}
         aria-expanded={open}
       >
         <span className="orb-ring orb-ring-one" />

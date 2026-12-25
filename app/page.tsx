@@ -39,7 +39,7 @@ const steps = [
     number: "02",
     title: "The AI clinic assistant responds",
     description:
-      "BotA guides the conversation, understands the patient's request and gathers relevant details.",
+      "SOVI guides the conversation, understands the patient's request and gathers relevant details.",
   },
   {
     number: "03",
@@ -72,9 +72,9 @@ const roadmap = [
 
 const faqs = [
   {
-    question: "What is BotA?",
+    question: "What is SOVI?",
     answer:
-      "BotA is an AI-powered clinic assistant designed to help healthcare practices handle routine patient enquiries and appointment requests through conversational interactions.",
+      "SOVI is an AI-powered clinic assistant designed to help healthcare practices handle routine patient enquiries and appointment requests through conversational interactions.",
   },
   {
     question: "How can an AI assistant help a clinic?",
@@ -82,24 +82,24 @@ const faqs = [
       "An AI clinic assistant can help respond to routine questions, collect appointment preferences and guide patients towards the next step. This can reduce repetitive communication handled by clinic staff.",
   },
   {
-    question: "Can BotA help with appointment booking?",
+    question: "Can SOVI help with appointment booking?",
     answer:
-      "BotA is designed to help patients communicate their appointment requirements and submit appointment requests. Automated availability checks, confirmed bookings and connected scheduling workflows depend on the features and integrations available.",
+      "SOVI is designed to help patients communicate their appointment requirements and submit appointment requests. Automated availability checks, confirmed bookings and connected scheduling workflows depend on the features and integrations available.",
   },
   {
-    question: "Is BotA a replacement for clinic staff?",
+    question: "Is SOVI a replacement for clinic staff?",
     answer:
-      "No. BotA is designed to support clinic teams with administrative communication. It does not replace healthcare professionals, clinical judgement or emergency services.",
+      "No. SOVI is designed to support clinic teams with administrative communication. It does not replace healthcare professionals, clinical judgement or emergency services.",
   },
   {
-    question: "Can BotA be configured for different clinics?",
+    question: "Can SOVI be configured for different clinics?",
     answer:
       "Clinic-specific settings and an administrative dashboard are part of the product development roadmap. The long-term goal is to make the assistant adaptable to different clinic requirements.",
   },
   {
-    question: "How can a clinic try BotA?",
+    question: "How can a clinic try SOVI?",
     answer:
-      "Clinic owners and practice managers can explore the available prototype using the Try the BotA Prototype link or contact the BotA team to discuss the product and potential pilot opportunities.",
+      "Clinic owners and practice managers can explore the available prototype using the Try the SOVI Prototype link or contact the SOVI team to discuss the product and potential pilot opportunities.",
   },
 ];
 
@@ -108,13 +108,13 @@ export default function Home() {
     <main>
       <header className="site-header">
         <nav className="nav-container" aria-label="Main navigation">
-          <a href="#home" className="brand" aria-label="BotA home">
+          <a href="#home" className="brand" aria-label="SOVI home">
             <img
               src="/bota-logo.png"
-              alt="BotA AI clinic assistant logo"
+              alt="SOVI AI clinic assistant logo"
               className="brand-logo"
             />
-            <span>BotA</span>
+            <span> </span>
             <span className="brand-status" />
           </a>
 
@@ -152,7 +152,7 @@ export default function Home() {
             </h1>
 
             <p className="hero-description">
-              BotA is an AI-powered clinic assistant designed to help
+              SOVI is an AI-powered clinic assistant designed to help
               healthcare practices handle routine patient enquiries and
               appointment requests through simple, responsive conversations.
               Give patients a clearer way to ask questions while helping
@@ -166,7 +166,7 @@ export default function Home() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Try the BotA prototype <span aria-hidden="true">↗</span>
+                Try the SOVI prototype <span aria-hidden="true">↗</span>
               </a>
 
               <a className="button button-secondary" href="#how-it-works">
@@ -182,7 +182,7 @@ export default function Home() {
 
           <div
             className="hero-visual"
-            aria-label="Illustrative preview of the BotA AI clinic assistant"
+            aria-label="Illustrative preview of the SOVI AI clinic assistant"
           >
             <div className="orbit orbit-one" />
             <div className="orbit orbit-two" />
@@ -207,7 +207,7 @@ export default function Home() {
             <div className="floating-label floating-label-bottom">
               <span className="mini-spark">✳</span>
               <div>
-                <strong>BotA assistant</strong>
+                <strong>SOVI assistant</strong>
                 <small>Ready to help</small>
               </div>
               <span className="label-arrow">↗</span>
@@ -240,7 +240,7 @@ export default function Home() {
             </h2>
 
             <p>
-              BotA brings AI-powered patient communication into the clinic
+              SOVI brings AI-powered patient communication into the clinic
               experience. From routine patient enquiries to appointment
               requests, the goal is to make everyday interactions simpler
               for patients and healthcare teams.
@@ -338,7 +338,7 @@ export default function Home() {
 
             <p>
               We believe technology should make healthcare communication
-              easier, not colder. BotA aims to help clinics spend less time
+              easier, not colder. SOVI aims to help clinics spend less time
               repeating routine information and more time supporting people.
               Our long-term vision is to make AI-powered clinic workflows
               more connected, configurable and accessible.
@@ -352,7 +352,7 @@ export default function Home() {
           <div className="vision-panel reveal">
             <div className="vision-panel-header">
               <span className="panel-indicator" />
-              BOTA / DESIGN PRINCIPLES
+              SOVI / DESIGN PRINCIPLES
               <span className="panel-version">V.01</span>
             </div>
 
@@ -404,7 +404,7 @@ export default function Home() {
             </h2>
 
             <p>
-              BotA is being developed with a broader vision for clinic
+              SOVI is being developed with a broader vision for clinic
               automation. We believe in being transparent about current
               capabilities and future product development.
             </p>
@@ -443,13 +443,13 @@ export default function Home() {
             <h2>
               Questions about
               <span className="gradient-text">
-                {" "}BotA?
+                {" "}SOVI?
               </span>
             </h2>
 
             <p>
               Learn more about our AI clinic assistant, patient enquiry
-              support, appointment requests and the future of BotA.
+              support, appointment requests and the future of SOVI.
             </p>
           </div>
 
@@ -486,7 +486,7 @@ export default function Home() {
 
             <p>
               Interested in an AI assistant for your clinic, a potential
-              partnership or simply want to learn more about BotA?
+              partnership or simply want to learn more about SOVI?
               Contact our team directly.
             </p>
 
@@ -503,7 +503,7 @@ export default function Home() {
                 className="button button-primary"
                 href="mailto:teams.bota@gmail.com"
               >
-                Email BotA ↗
+                Email SOVI ↗
               </a>
 
               <a
@@ -517,7 +517,7 @@ export default function Home() {
             </div>
 
             <span className="contact-footnote">
-              BotA supports clinic teams. It does not replace professional
+              SOVI supports clinic teams. It does not replace professional
               medical judgement or emergency care.
             </span>
           </div>
@@ -529,10 +529,10 @@ export default function Home() {
           <a href="#home" className="brand footer-brand">
             <img
               src="/bota-logo.png"
-              alt="BotA AI clinic assistant logo"
+              alt="SOVI AI clinic assistant logo"
               className="brand-logo"
             />
-            <span>BotA</span>
+            <span> </span>
           </a>
 
           <p>
@@ -545,7 +545,7 @@ export default function Home() {
         </div>
 
         <div className="footer-bottom container-width">
-          <span>© 2026 BotA</span>
+          <span>© 2026 SOVI</span>
           <span>Designed for clearer clinic communication.</span>
         </div>
       </footer>

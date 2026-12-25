@@ -5,7 +5,7 @@ import AIChatWidget from "../components/AIChatWidget";
 import Loader from "@/components/loader";
 
 const siteUrl = "https://bota-website.vercel.app";
-const siteName = "BotA";
+const siteName = "SOVI";
 const logoUrl = `${siteUrl}/bota-logo.png`;
 
 export const metadata: Metadata = {
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
   },
 
   title: {
-    default: "BotA | AI-Powered Clinic Assistant",
-    template: "%s | BotA",
+    default: "SOVI | AI-Powered Clinic Assistant",
+    template: "%s | SOVI",
   },
 
   description:
-    "BotA is an AI-powered clinic assistant that helps healthcare teams manage routine patient enquiries and appointment requests.",
+    "SOVI is an AI-powered clinic assistant that helps healthcare teams manage routine patient enquiries and appointment requests.",
 
   applicationName: siteName,
 
@@ -42,9 +42,9 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    title: "BotA | AI-Powered Clinic Assistant",
+    title: "SOVI | AI-Powered Clinic Assistant",
     description:
-      "Simplify clinic communication with BotA's AI-powered patient enquiry and appointment-request assistant.",
+      "Simplify clinic communication with SOVI's AI-powered patient enquiry and appointment-request assistant.",
     url: siteUrl,
     siteName,
     type: "website",
@@ -54,16 +54,16 @@ export const metadata: Metadata = {
         url: "/bota-logo.png",
         width: 512,
         height: 512,
-        alt: "BotA AI Clinic Assistant logo",
+        alt: "SOVI AI Clinic Assistant logo",
       },
     ],
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "BotA | AI-Powered Clinic Assistant",
+    title: "SOVI | AI-Powered Clinic Assistant",
     description:
-      "Explore BotA's AI-powered clinic assistant for patient enquiries and appointment requests.",
+      "Explore SOVI's AI-powered clinic assistant for patient enquiries and appointment requests.",
     images: ["/bota-logo.png"],
   },
 };
@@ -74,7 +74,7 @@ const structuredData = {
     {
       "@type": "Organization",
       "@id": `${siteUrl}/#organization`,
-      name: "BotA",
+      name: "SOVI",
       url: `${siteUrl}/`,
       logo: {
         "@type": "ImageObject",
@@ -86,10 +86,10 @@ const structuredData = {
     {
       "@type": "WebSite",
       "@id": `${siteUrl}/#website`,
-      name: "BotA",
+      name: "SOVI",
       alternateName: [
-        "BotA AI Clinic Assistant",
-        "BotA Clinic Assistant",
+        "SOVI AI Clinic Assistant",
+        "SOVI Clinic Assistant",
       ],
       url: `${siteUrl}/`,
       publisher: {

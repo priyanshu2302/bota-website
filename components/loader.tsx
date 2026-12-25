@@ -39,7 +39,7 @@ export default function Loader() {
       className={`bota-loader ${leaving ? "bota-loader--leaving" : ""}`}
       role="status"
       aria-live="polite"
-      aria-label={`Loading BotA: ${progress}%`}
+      aria-label={`Loading SOVI: ${progress}%`}
     >
       <div className="bota-loader__content">
         <div className="bota-loader__orbit">
@@ -60,7 +60,7 @@ export default function Loader() {
         </div>
 
         <h1 className="bota-loader__title">
-          Welcome to <span>BotA</span>
+          Welcome to <span>SOVI</span>
         </h1>
 
         <div className="bota-loader__counter">
